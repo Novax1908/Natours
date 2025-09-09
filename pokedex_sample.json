@@ -1,0 +1,819 @@
+{
+    "pokedex": [
+        {
+            "id": 1,
+            "name": "Bulbasaur 1",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 45,
+                "attack": 49
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Charmander 2",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 40,
+                "attack": 53
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Squirtle 3",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 46,
+                "attack": 50
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Bulbasaur 4",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 48,
+                "attack": 52
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Charmander 5",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 43,
+                "attack": 56
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Squirtle 6",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 49,
+                "attack": 48
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Bulbasaur 7",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 51,
+                "attack": 50
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Charmander 8",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 46,
+                "attack": 54
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Squirtle 9",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 52,
+                "attack": 51
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Bulbasaur 10",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 54,
+                "attack": 53
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 11,
+            "name": "Charmander 11",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 39,
+                "attack": 52
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Squirtle 12",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 45,
+                "attack": 49
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 13,
+            "name": "Bulbasaur 13",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 47,
+                "attack": 51
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 14,
+            "name": "Charmander 14",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 42,
+                "attack": 55
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 15,
+            "name": "Squirtle 15",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 48,
+                "attack": 52
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 16,
+            "name": "Bulbasaur 16",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 50,
+                "attack": 49
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 17,
+            "name": "Charmander 17",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 45,
+                "attack": 53
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 18,
+            "name": "Squirtle 18",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 51,
+                "attack": 50
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 19,
+            "name": "Bulbasaur 19",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 53,
+                "attack": 52
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 20,
+            "name": "Charmander 20",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 48,
+                "attack": 56
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 21,
+            "name": "Squirtle 21",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 44,
+                "attack": 48
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 22,
+            "name": "Bulbasaur 22",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 46,
+                "attack": 50
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 23,
+            "name": "Charmander 23",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 41,
+                "attack": 54
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 24,
+            "name": "Squirtle 24",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 47,
+                "attack": 51
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 25,
+            "name": "Bulbasaur 25",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 49,
+                "attack": 53
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 26,
+            "name": "Charmander 26",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 44,
+                "attack": 52
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 27,
+            "name": "Squirtle 27",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 50,
+                "attack": 49
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 28,
+            "name": "Bulbasaur 28",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 52,
+                "attack": 51
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 29,
+            "name": "Charmander 29",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 47,
+                "attack": 55
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 30,
+            "name": "Squirtle 30",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 53,
+                "attack": 52
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 31,
+            "name": "Bulbasaur 31",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 45,
+                "attack": 49
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 32,
+            "name": "Charmander 32",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 40,
+                "attack": 53
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 33,
+            "name": "Squirtle 33",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 46,
+                "attack": 50
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 34,
+            "name": "Bulbasaur 34",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 48,
+                "attack": 52
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 35,
+            "name": "Charmander 35",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 43,
+                "attack": 56
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 36,
+            "name": "Squirtle 36",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 49,
+                "attack": 48
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 37,
+            "name": "Bulbasaur 37",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 51,
+                "attack": 50
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        },
+        {
+            "id": 38,
+            "name": "Charmander 38",
+            "type": [
+                "Fire"
+            ],
+            "weaknesses": [
+                "Water",
+                "Ground",
+                "Rock"
+            ],
+            "baseStats": {
+                "hp": 46,
+                "attack": 54
+            },
+            "abilities": [
+                "Blaze",
+                "Solar Power"
+            ]
+        },
+        {
+            "id": 39,
+            "name": "Squirtle 39",
+            "type": [
+                "Water"
+            ],
+            "weaknesses": [
+                "Electric",
+                "Grass"
+            ],
+            "baseStats": {
+                "hp": 52,
+                "attack": 51
+            },
+            "abilities": [
+                "Torrent",
+                "Rain Dish"
+            ]
+        },
+        {
+            "id": 40,
+            "name": "Bulbasaur 40",
+            "type": [
+                "Grass",
+                "Poison"
+            ],
+            "weaknesses": [
+                "Fire",
+                "Flying",
+                "Ice",
+                "Psychic"
+            ],
+            "baseStats": {
+                "hp": 54,
+                "attack": 53
+            },
+            "abilities": [
+                "Overgrow",
+                "Chlorophyll"
+            ]
+        }
+    ]
+}
